@@ -13,37 +13,7 @@
   <a href="https://github.com/erikadiameka"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-erikadiameka-0B1220?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-## About Me
 
-Hi, I'm Erik Adia Meka,  an Informatics student who enjoys building modern web applications and learning cybersecurity.
-
-I love creating useful software with Laravel, JavaScript, PHP and MySQL while continuously improving my programming skills.
-
-Besides coding, I'm also building MekaFood Project to support local UMKM through engaging food content.
-
-## Current Focus
-
-| Area | What I am exploring |
-| --- | --- |
-| **Full Stack Web Development** | Developing responsive, secure and scalable web applications using Laravel, PHP, MySQL, JavaScript, Tailwind CSS and REST APIs. |
-| **Cyber Security** | Learning Web Security, OWASP Top 10, SQL Injection, Vulnerability Assessment, Penetration Testing and Secure Coding. |
-| **Artificial Intelligence** | Exploring AI tools, automation, Large Language Models, Prompt Engineering and AI-assisted software development. |
-| **Content Creation** | Building MekaFood Project through TikTok, Instagram, YouTube Shorts and Facebook by creating engaging food review content. |
-| **Continuous Learning** | Always improving programming skills through personal projects, open-source exploration and university assignments. |
-
-## Featured Work
-
-| Project | Focus | Why it matters |
-| --- | --- | --- |
-| [**KT Pilangsari**](https://github.com/erikadiameka) | Organization Management System | A modern organizational website with news management, member management, authentication and administration dashboard. |
-| [**Portfolio Website**](https://github.com/erikadiameka) | Personal Portfolio | A responsive personal portfolio showcasing projects, skills and learning journey as an Informatics student. [Live](https://erikadiameka.github.io/itw2024_project2_243040013/) |
-| [**Recon Tools**](https://github.com/erikadiameka) | Cyber Security | A collection of networking and reconnaissance tools developed for learning ethical hacking and security assessment. |
-| [**Web Scanner**](https://github.com/erikadiameka) | Web Security | A learning project focused on identifying common web vulnerabilities and improving secure software development practices. |
-| [**MekaFood Project**](https://github.com/erikadiameka) | Content Creator | A social media brand dedicated to reviewing local food, supporting UMKM and creating engaging short-form content. |
-
-## Research Direction
-
-I am passionate about building secure web applications, improving backend architecture, learning cybersecurity techniques, and integrating AI into practical software solutions.
 
 ## Tech Stack
 
