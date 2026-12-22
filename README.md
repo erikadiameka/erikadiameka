@@ -15,18 +15,4 @@
 
 
 
-## Tech Stack
 
-`HTML5` · `CSS3` · `JavaScript` · `PHP` · `Laravel` · `MySQL` · `Node.js` · `Express.js` · `React Native` · `Expo` · `Python` · `Git` · `GitHub` · `Linux` · `VS Code` · `Postman` · `Tailwind CSS`
-
-## Recent Activity
-
-<!-- AUTO:ACTIVITY:START -->
-_Recent public activity will appear here after the workflow runs._
-<!-- AUTO:ACTIVITY:END -->
-
----
-
-<p align="center">
-  Keep Learning • Keep Building • Keep Sharing 🚀
-</p>
